@@ -1,0 +1,6 @@
+build/
+.vscode
+
+# Exclude large library files
+# Users should download these dependencies separately
+lib/
